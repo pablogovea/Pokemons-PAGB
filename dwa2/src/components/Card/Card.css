@@ -1,0 +1,23 @@
+.card{
+    margin: 10px;
+    background-color: black;
+    color: White;
+}
+
+.card-evo{
+    border: 2px dashed red;
+}
+
+.card-norm{
+    border: 2px solid blue;
+}
+
+div img{
+    width: 100px;
+    height: 100px;
+}
+
+div span{
+    background-color: yellowgreen;
+    border-radius: 45%;
+}

@@ -1,0 +1,65 @@
+header{
+    background-color: lightpink;
+    color: aliceblue;
+}
+
+main{
+    background-color: lightgoldenrodyellow;
+}
+
+aside{
+    background-color: lightgrey;
+}
+
+#contenedor{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+}
+
+footer{
+    background-color: aquamarine;
+}
+
+table{
+    border: collapse;
+}
+
+tr,td{
+    border: 1px solid red;
+    background-color: black;
+    color: aliceblue
+}
+
+td:hover{
+    cursor: pointer;
+    background-color: aliceblue;
+    color: blue;
+}
+
+#bandera{
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    border-radius: 50%;
+    margin: 25px;
+    animation: mover 1s infinite ease-in-out alternate-reverse;
+}
+
+@keyframes mover {
+    0%{
+        transform: scale(1.6);
+        background-color: greenyellow;
+        transform: translateX(30px);
+
+    }
+    100%{
+        transform: scale(1.0);
+    }
+}
+
+@media(min-width: 720px){
+    #contenedor{
+        grid-template-columns: 3fr 1fr;
+        color: red;
+    }
+}
